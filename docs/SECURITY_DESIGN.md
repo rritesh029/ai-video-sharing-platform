@@ -1,0 +1,8 @@
+# Security Design
+
+Baseline v0.2 — proposed; no implementation or tests executed.
+
+Threats: credential theft, unauthorized media access, upload abuse, malicious media, injection, CSRF/XSS, replay, payment fraud, resource exhaustion. Argon2id password hashing; short-lived JWT and rotated hashed refresh tokens in Secure HttpOnly cookies; CSRF defense for cookie-authenticated mutations; strict CORS; parameterized SQL; sanitize rendered content; server-side RBAC and ownership checks. Guest public only; registered user engagement; creator own content; moderator reports; admin scoped management. Private S3, signed upload/playback, validate size/type and ownership, quarantine until processing, bounded FFmpeg worker without shell interpolation. Rate limits and quotas, audit logs without tokens or PII, encrypted transit/storage, least privilege IAM. Verify webhook signature and deduplicate provider event. OAuth/OIDC provider eligibility pending. Account deletion, retention, copyright/report workflow and privacy obligations need design approval. Dependency and image scans; secrets never in Git. Exact token TTL, policy matrix and incident response pending.
+
+## AI security
+Authorize before retrieval and after ranking; isolate private embeddings and artifacts. Treat transcripts, comments and prompts as untrusted; no tool execution or arbitrary SQL from model output. Restrict service identity, outbound access, payload size and quotas. Redact secrets and personal data from model inputs/logs. Human review for moderation, fraud and infrastructure actions; payment and access checks deterministic. Consent, retention, deletion and model license review mandatory.
