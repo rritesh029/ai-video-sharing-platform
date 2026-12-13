@@ -2,7 +2,7 @@
 
 Days 1–3 · 30 planned hours · Status: Not started
 
-[Master roadmap](README.md) | [Requirements](../REQUIREMENTS.md) | [AI requirements](../AI_REQUIREMENTS.md) | [Test plan](../TEST_PLAN.md)
+[Master roadmap](../README.md) | [Requirements](../REQUIREMENTS.md) | [AI requirements](../AI_REQUIREMENTS.md) | [Test plan](../TEST_PLAN.md)
 
 ## Entry gate
 

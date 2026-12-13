@@ -6,7 +6,7 @@
 
 | Phase | Days | Hours | Document | Status |
 |---|---|---|---|---|
-| 01 | 1–3 | 30 | [Cloud & Backend Foundations](PHASE_01.md) | Pending |
+| 01 | 1–3 | 30 | [Cloud & Backend Foundations](Phase1/PHASE_01.md) | Pending |
 | 02 | 4–7 | 40 | [Database & Core Backend](PHASE_02.md) | Pending |
 | 03 | 8–11 | 40 | [Video Processing & Streaming](PHASE_03.md) | Pending |
 | 04 | 12–16 | 50 | [AI Video Intelligence & Search](PHASE_04.md) | Pending |
